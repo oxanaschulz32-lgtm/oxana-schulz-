@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Оксана Шульц — Архитектор женской природы | Женский ментор в Германии</title>
+<meta name="description" content="Оксана Шульц — архитектор женской природы. Помогаю женщинам 35+ в Европе выйти из усталости и масок к себе настоящей. МАК, расстановки, архетипы, природные ритуалы.">
+<meta name="keywords" content="женский ментор Германия, архетипы женщины, расстановки с родом, МАК карты, женские круги, найти себя, женское счастье">
+<meta property="og:title" content="Оксана Шульц — Архитектор женской природы">
+<meta property="og:description" content="Мир изменился. Женская природа — нет. Помогаю женщинам 35+ найти себя настоящую.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --c: #FDF8F4;
+  --p: #F5EDE4;
+  --bl: #F2D6D9;
+  --du: #E8B4B8;
+  --ro: #D4878F;
+  --de: #A85560;
+  --dk: #8B3A45;
+  --bu: #5C1F2E;
+  --go: #C9A96E;
+  --sg: #EDD9B0;
+  --li: #E8DDD0;
+  --ba: #8B6F5E;
+  --fo: #5C7A5C;
+  --tx: #3A2A2E;
+  --mu: #7A5A60;
+  --ww: #FEFCFA;
+  --lr: #FAF0F1;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Lato',sans-serif;background:var(--c);color:var(--tx);font-weight:300;line-height:1.7;overflow-x:hidden}
+
+/* ── TYPOGRAPHY ── */
+.serif{font-family:'Cormorant Garamond',serif}
+h1,h2,h3,.display{font-family:'Cormorant Garamond',serif;font-weight:300}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:.9rem 3rem;display:flex;justify-content:space-between;align-items:center;background:rgba(253,248,244,.95);backdrop-filter:blur(16px);border-bottom:1px solid rgba(201,169,110,.12);transition:all .3s}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--dk);letter-spacing:.04em;text-decoration:none}
+.nav-links{display:flex;gap:2.2rem;list-style:none}
+.nav-links a{font-size:.7rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--mu);text-decoration:none;transition:color .3s}
+.nav-links a:hover{color:var(--de)}
+.nav-cta{background:var(--dk);color:var(--c)!important;padding:.4rem 1.2rem!important;letter-spacing:.1em!important}
+.nav-cta:hover{background:var(--de)!important}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding-top:68px;overflow:hidden}
+.hero-img{position:relative;overflow:hidden;background:var(--p)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center top;filter:saturate(.85)}
+.hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,transparent 55%,var(--c))}
+.hero-content{display:flex;flex-direction:column;justify-content:center;padding:5rem 4rem 5rem 2.5rem}
+.hero-eyebrow{font-size:.62rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--go);margin-bottom:1.6rem}
+.hero-name{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,4vw,3.8rem);font-weight:300;line-height:1.05;color:var(--dk);margin-bottom:.3rem}
+.hero-name em{font-style:italic;color:var(--de)}
+.hero-title{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;color:var(--mu);margin-bottom:2.2rem;letter-spacing:.02em}
+.hero-slogan{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic;color:var(--de);border-left:2px solid var(--go);padding-left:1.3rem;margin-bottom:2.5rem;line-height:1.5}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2.5rem}
+.tag{font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.3rem .9rem;border:1px solid var(--du);border-radius:20px;color:var(--mu);background:var(--ww)}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-primary{display:inline-flex;align-items:center;gap:.5rem;background:var(--dk);color:var(--c);padding:.85rem 2rem;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:all .3s;border:none;cursor:pointer}
+.btn-primary:hover{background:var(--de);transform:translateY(-1px)}
+.btn-secondary{display:inline-flex;align-items:center;gap:.5rem;background:transparent;color:var(--dk);padding:.85rem 2rem;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:1px solid var(--du);transition:all .3s;cursor:pointer}
+.btn-secondary:hover{border-color:var(--de);color:var(--de)}
+.hero-scroll{position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.5rem;color:var(--mu);font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;animation:bounce 2s infinite}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+
+/* ── SECTIONS ── */
+section{padding:6rem 3rem}
+.container{max-width:1000px;margin:0 auto}
+.sec-label{font-size:.6rem;font-weight:700;letter-spacing:.35em;text-transform:uppercase;color:var(--go);margin-bottom:.6rem;display:block}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:300;color:var(--dk);line-height:1.2;margin-bottom:.5rem}
+.sec-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem;color:var(--mu);margin-bottom:2.8rem}
+
+/* ── DIVIDER ── */
+.floral{display:flex;align-items:center;gap:1rem;justify-content:center;margin:2rem 0}
+.floral::before,.floral::after{content:'';flex:1;max-width:100px;height:1px;background:linear-gradient(to right,transparent,var(--go))}
+.floral::after{background:linear-gradient(to left,transparent,var(--go))}
+.floral span{color:var(--ro);font-size:1rem}
+
+/* ── MANIFESTO ── */
+.manifesto{background:var(--bu);padding:6rem 3rem;text-align:center}
+.manifesto-text{font-family:'Cormorant Garamond',serif;font-size:clamp(1.1rem,2vw,1.5rem);font-style:italic;color:rgba(253,248,244,.85);line-height:1.9;max-width:700px;margin:0 auto 2rem}
+.manifesto-text strong{color:var(--du);font-style:normal;font-weight:400}
+.manifesto-sig{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;color:var(--go)}
+
+/* ── ABOUT ── */
+.about{background:var(--p)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.about-text p{font-size:.95rem;color:var(--tx);margin-bottom:1.1rem;line-height:1.9}
+.about-text strong{color:var(--dk);font-weight:700}
+.about-text em{color:var(--de);font-style:italic}
+.about-sig{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;color:var(--de);margin-top:1.8rem}
+.fact-list{display:flex;flex-direction:column;gap:1.1rem}
+.fact{background:var(--ww);padding:1.2rem 1.5rem;border-left:3px solid var(--ro)}
+.fact-icon{font-size:1rem;margin-bottom:.3rem;display:block}
+.fact-title{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:500;color:var(--dk);margin-bottom:.2rem}
+.fact-desc{font-size:.8rem;color:var(--mu);line-height:1.55}
+
+/* ── SYSTEM ── */
+.system{background:var(--c)}
+.system-intro{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--de);text-align:center;max-width:600px;margin:0 auto 3rem;line-height:1.7}
+.sys-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.2rem}
+.sys-card{background:var(--ww);border:1px solid var(--bl);padding:1.8rem 1.4rem;text-align:center;transition:all .3s;position:relative;overflow:hidden}
+.sys-card::before{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(to right,var(--ro),var(--go));transform:scaleX(0);transition:transform .3s}
+.sys-card:hover{border-color:var(--ro);transform:translateY(-3px);box-shadow:0 8px 24px rgba(139,58,69,.08)}
+.sys-card:hover::before{transform:scaleX(1)}
+.sys-emoji{font-size:1.8rem;margin-bottom:.8rem;display:block}
+.sys-title{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:500;color:var(--dk);margin-bottom:.4rem}
+.sys-desc{font-size:.78rem;color:var(--mu);line-height:1.5}
+
+/* ── TRANSFORM ── */
+.transform{background:var(--dk)}
+.transform-grid{display:grid;grid-template-columns:1fr 80px 1fr;gap:2rem;align-items:center;margin-top:3rem}
+.t-col h3{font-family:'Cormorant Garamond',serif;font-size:.85rem;font-weight:400;letter-spacing:.12em;text-transform:uppercase;margin-bottom:1.2rem;color:rgba(253,248,244,.45)}
+.t-list{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+.t-before li{background:rgba(255,255,255,.05);color:rgba(253,248,244,.6);font-size:.88rem;padding:.6rem 1rem;line-height:1.4}
+.t-after li{background:rgba(201,169,110,.12);color:var(--c);font-size:.88rem;padding:.6rem 1rem;line-height:1.4;border-left:2px solid var(--go)}
+.t-arrow{text-align:center;color:var(--go);font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.9rem;line-height:1.8;opacity:.7}
+
+/* ── PRODUCTS ── */
+.products{background:var(--p)}
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem}
+.prod{background:var(--ww);border:1px solid var(--bl);padding:2rem 1.6rem;position:relative;display:flex;flex-direction:column;transition:all .3s}
+.prod:hover{border-color:var(--ro);transform:translateY(-3px);box-shadow:0 10px 28px rgba(139,58,69,.09)}
+.prod-badge{position:absolute;top:-10px;left:1.4rem;background:var(--ro);color:#fff;font-size:.58rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;padding:.22rem .8rem}
+.prod-badge.vip{background:var(--bu)}
+.prod-badge.free{background:var(--fo)}
+.prod-emoji{font-size:1.8rem;margin-bottom:1rem}
+.prod-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:500;color:var(--dk);margin-bottom:.5rem;line-height:1.3}
+.prod-desc{font-size:.8rem;color:var(--mu);line-height:1.6;margin-bottom:1.2rem;flex:1}
+.prod-includes{list-style:none;margin-bottom:1.2rem}
+.prod-includes li{font-size:.78rem;color:var(--tx);padding:.25rem 0;border-bottom:1px solid var(--bl)}
+.prod-includes li::before{content:'✦ ';color:var(--go)}
+.prod-price{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;color:var(--de);margin-bottom:1rem}
+.prod-price small{font-size:.72rem;font-family:'Lato',sans-serif;color:var(--mu)}
+.prod-btn{display:block;text-align:center;padding:.65rem;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid var(--dk);color:var(--dk);background:transparent;cursor:pointer;transition:all .3s;width:100%}
+.prod-btn:hover,.prod-btn.active{background:var(--dk);color:var(--c)}
+
+/* ── TESTIMONIALS ── */
+.testimonials{background:var(--c)}
+.t-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.t-card{background:var(--ww);border:1px solid var(--bl);padding:2rem}
+.t-q{font-family:'Cormorant Garamond',serif;font-size:3rem;color:var(--du);line-height:.4;margin-bottom:.9rem}
+.t-text{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--tx);line-height:1.75;margin-bottom:1rem}
+.t-name{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ro)}
+.t-role{font-size:.68rem;color:var(--mu)}
+
+/* ── FAQ ── */
+.faq{background:var(--p)}
+.faq-list{max-width:720px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--du);padding:1.5rem 0;cursor:pointer}
+.faq-q{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--dk);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q::after{content:'＋';color:var(--go);font-size:1.2rem;font-style:normal;flex-shrink:0;transition:transform .3s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{font-size:.9rem;color:var(--mu);line-height:1.8;max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s}
+.faq-item.open .faq-a{max-height:300px;padding-top:.8rem}
+
+/* ── CTA ── */
+.cta-sec{background:linear-gradient(135deg,var(--dk) 0%,var(--de) 100%);text-align:center;padding:6rem 3rem}
+.cta-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;color:var(--c);line-height:1.2;margin-bottom:.8rem}
+.cta-title em{font-style:italic;color:var(--du)}
+.cta-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem;color:rgba(253,248,244,.6);margin-bottom:2.5rem}
+.cta-word{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:300;color:var(--go);letter-spacing:.3em;border:1px solid rgba(201,169,110,.4);padding:.8rem 2.5rem;margin-bottom:1.5rem}
+.cta-note{font-size:.82rem;color:rgba(253,248,244,.45);margin-bottom:2rem}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-cream{display:inline-flex;align-items:center;gap:.5rem;background:var(--c);color:var(--dk);padding:.85rem 2rem;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:all .3s}
+.btn-cream:hover{background:var(--bl)}
+.btn-outline-light{display:inline-flex;align-items:center;gap:.5rem;background:transparent;color:var(--c);padding:.85rem 2rem;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:1px solid rgba(253,248,244,.28);transition:all .3s}
+.btn-outline-light:hover{border-color:var(--c)}
+
+/* ── FOOTER ── */
+footer{background:var(--tx);color:rgba(253,248,244,.45);padding:3rem 3rem 2rem;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:3rem}
+.f-brand .f-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--c);margin-bottom:.3rem}
+.f-brand .f-tag{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88rem;color:var(--go);margin-bottom:.8rem}
+.f-brand p{font-size:.78rem;line-height:1.7;max-width:280px}
+.f-col h4{font-size:.65rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(253,248,244,.6);margin-bottom:1rem}
+.f-col a{display:block;font-size:.8rem;color:rgba(253,248,244,.4);text-decoration:none;margin-bottom:.5rem;transition:color .3s}
+.f-col a:hover{color:var(--go)}
+.f-bottom{grid-column:1/-1;border-top:1px solid rgba(253,248,244,.08);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.7rem}
+.f-social{display:flex;gap:1rem}
+.f-social a{color:rgba(253,248,244,.4);text-decoration:none;font-size:.7rem;letter-spacing:.08em;transition:color .3s}
+.f-social a:hover{color:var(--go)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-img{height:55vw;min-height:260px}
+  .hero-img::after{background:linear-gradient(to top,var(--c) 5%,transparent)}
+  .hero-content{padding:2.5rem 1.5rem 3.5rem}
+  .about-grid{grid-template-columns:1fr;gap:2.5rem}
+  .transform-grid{grid-template-columns:1fr}
+  .t-arrow{transform:rotate(90deg);margin:.5rem auto}
+  nav{padding:.75rem 1.5rem}
+  .nav-links{display:none}
+  section{padding:4rem 1.5rem}
+  footer{grid-template-columns:1fr;gap:2rem}
+  .f-bottom{flex-direction:column;gap:1rem;text-align:center}
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero-eyebrow{animation:fadeUp .8s ease both}
+.hero-name{animation:fadeUp .8s .1s ease both}
+.hero-title{animation:fadeUp .8s .2s ease both}
+.hero-slogan{animation:fadeUp .8s .3s ease both}
+.hero-tags{animation:fadeUp .8s .4s ease both}
+.hero-btns{animation:fadeUp .8s .5s ease both}
+
+/* ── SCROLL REVEAL ── */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Оксана Шульц 🪆</a>
+  <ul class="nav-links">
+    <li><a href="#about">Обо мне</a></li>
+    <li><a href="#system">Система</a></li>
+    <li><a href="#products">Программы</a></li>
+    <li><a href="#testimonials">Отзывы</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact" class="nav-cta">Написать мне</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-img">
+    <!-- ЗАМЕНИ: src="твоё_фото.jpg" -->
+    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=900&q=80" alt="Оксана Шульц — Архитектор женской природы">
+  </div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Архитектор женской природы · Германия</span>
+    <h1 class="hero-name">Оксана<br><em>Шульц</em></h1>
+    <p class="hero-title">Женский ментор · Мама 4 детей · 24 года между двух миров</p>
+    <blockquote class="hero-slogan">Мир изменился.<br>Женская природа — нет.</blockquote>
+    <div class="hero-tags">
+      <span class="tag">Работа с родом</span>
+      <span class="tag">Архетипы</span>
+      <span class="tag">Чакры</span>
+      <span class="tag">Тело</span>
+      <span class="tag">Ритуалы</span>
+      <span class="tag">Женские круги</span>
+    </div>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">🎁 Получить медитацию</a>
+      <a href="#products" class="btn-secondary">Программы →</a>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<div class="manifesto">
+  <p class="manifesto-text">
+    Ты можешь зарабатывать. Растить детей. Строить карьеру. Жить в Европе.<br>
+    <strong>И всё равно чувствовать что что-то не так.</strong><br><br>
+    Не потому что ты сломана.<br>
+    А потому что женская природа в тебе<br>
+    всё это время просто <strong>ждала.</strong><br><br>
+    Ждала когда ты вернёшься домой — к себе. 🪆
+  </p>
+  <p class="manifesto-sig">— Оксана Шульц</p>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <span class="sec-label reveal">Обо мне</span>
+    <h2 class="sec-title reveal">Из инженера — в архитектора женской природы</h2>
+    <p class="sec-sub reveal">Моя история — это и есть моя работа</p>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Меня зовут Оксана. Мне 39 лет. В 15 лет я приехала в Германию <strong>без единого слова по-немецки.</strong> Стала хорошей девочкой которая делает то что нужно — и поступила на машиностроение.</p>
+        <p>Три кесарева. Потеря ребёнка на 12-й неделе. Трижды на грани жизни и смерти. Годы в сложных отношениях. Переезды с четырьмя детьми.</p>
+        <p>И только после четвёртых родов я <strong>сняла маску.</strong></p>
+        <p>Под ней была я — настоящая. Та которая любит цветы и тишину. Которая несёт в себе <em>и славянскую душу и германскую мудрость.</em></p>
+        <p>Сегодня моя миссия — помогать женщинам жить в современном мире не теряя связь со своей природой. Через тело, род, архетипы и ритуалы двух культур.</p>
+        <p class="about-sig">— Оксана Шульц 🌸</p>
+      </div>
+      <div class="fact-list reveal">
+        <div class="fact">
+          <span class="fact-icon">🪆</span>
+          <div class="fact-title">Архитектор женской природы</div>
+          <div class="fact-desc">Авторская система «Матрица женской природы» — архетипы, чакры, природные циклы, работа с родом</div>
+        </div>
+        <div class="fact">
+          <span class="fact-icon">🌉</span>
+          <div class="fact-title">Мост между двух культур</div>
+          <div class="fact-desc">Славянские традиции + германская мудрость — Rauhnächte, Купала, Jahreskreis, солнцестояния</div>
+        </div>
+        <div class="fact">
+          <span class="fact-icon">🌲</span>
+          <div class="fact-title">Живу так как учу</div>
+          <div class="fact-desc">Деревянный дом у леса · Натуральная одежда · Природная красота · Женское достоинство</div>
+        </div>
+        <div class="fact">
+          <span class="fact-icon">📚</span>
+          <div class="fact-title">Образование и обучение</div>
+          <div class="fact-desc">Энергокоуч по методу Татьяны Соло · Работа по системе Инны Маруниной · Веды · Владимир Древс</div>
+        </div>
+        <div class="fact">
+          <span class="fact-icon">👨‍👩‍👧‍👦</span>
+          <div class="fact-title">Мама четырёх детей</div>
+          <div class="fact-desc">Знаю изнутри что значит быть женщиной, матерью и собой — одновременно</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SYSTEM -->
+<section class="system" id="system">
+  <div class="container">
+    <span class="sec-label reveal" style="text-align:center;display:block">Моя система</span>
+    <h2 class="sec-title reveal" style="text-align:center">Матрица женской природы</h2>
+    <p class="sec-sub reveal" style="text-align:center">Уникальное соединение которого нет больше нигде</p>
+    <p class="system-intro reveal">Каждая женщина — матрёшка. У каждой свой путь домой к себе. Все методы служат одной цели — найти тебя настоящую.</p>
+    <div class="floral reveal"><span>🪆</span></div>
+    <div class="sys-grid reveal">
+      <div class="sys-card">
+        <span class="sys-emoji">👁</span>
+        <div class="sys-title">МАК-карты</div>
+        <div class="sys-desc">Достучаться до того что слова не говорят — через образы и метафоры</div>
+      </div>
+      <div class="sys-card">
+        <span class="sys-emoji">🌲</span>
+        <div class="sys-title">Расстановки с родом</div>
+        <div class="sys-desc">Освободиться от родовых программ которые держат тебя годами</div>
+      </div>
+      <div class="sys-card">
+        <span class="sys-emoji">💃</span>
+        <div class="sys-title">Танец и тело</div>
+        <div class="sys-desc">Вернуться в тело через движение — почувствовать себя живой</div>
+      </div>
+      <div class="sys-card">
+        <span class="sys-emoji">🔮</span>
+        <div class="sys-title">Архетипы и чакры</div>
+        <div class="sys-desc">5 архетипов Юнга + ведическая система чакр — понять свою природу</div>
+      </div>
+      <div class="sys-card">
+        <span class="sys-emoji">🎨</span>
+        <div class="sys-title">Интуитивная акварель</div>
+        <div class="sys-desc">Раскрыть творчество и интуицию через свободное рисование</div>
+      </div>
+      <div class="sys-card">
+        <span class="sys-emoji">🌸</span>
+        <div class="sys-title">Женские круги</div>
+        <div class="sys-desc">Безопасное пространство среди женщин которые понимают без слов</div>
+      </div>
+      <div class="sys-card">
+        <span class="sys-emoji">🕯️</span>
+        <div class="sys-title">Природные ритуалы</div>
+        <div class="sys-desc">Rauhnächte · Купала · Солнцестояния · Лунный календарь</div>
+      </div>
+      <div class="sys-card">
+        <span class="sys-emoji">🌺</span>
+        <div class="sys-title">Ароматерапия</div>
+        <div class="sys-desc">Эфирные масла как инструмент энергетической поддержки и исцеления</div>
+      </div>
+      <div class="sys-card">
+        <span class="sys-emoji">❄️</span>
+        <div class="sys-title">Сауна зимой</div>
+        <div class="sys-desc">Очищение через природные стихии — огонь, вода, пар, холод</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSFORMATION -->
+<section class="transform" id="transform">
+  <div class="container">
+    <span class="sec-label reveal" style="color:var(--go)">Трансформация</span>
+    <h2 class="sec-title reveal" style="color:var(--c)">От А к Б — твой путь домой</h2>
+    <p class="sec-sub reveal" style="color:rgba(253,248,244,.5)">Из усталости и масок — к силе и женскому счастью</p>
+    <div class="transform-grid reveal">
+      <div class="t-col">
+        <h3>Сейчас</h3>
+        <ul class="t-list t-before">
+          <li>Просыпаешься без радости и смысла</li>
+          <li>Живёшь для всех — себя нет</li>
+          <li>Носишь маску сильной женщины</li>
+          <li>Эмоциональные качели без причины</li>
+          <li>Не знаешь чего хочешь</li>
+          <li>Между двух миров — нигде не дома</li>
+        </ul>
+      </div>
+      <div class="t-arrow">🪆<br><br>ПУТЬ<br>ДОМОЙ<br><br>→</div>
+      <div class="t-col">
+        <h3>После</h3>
+        <ul class="t-list t-after">
+          <li>Просыпаешься с ощущением смысла</li>
+          <li>Живёшь своей жизнью — из себя</li>
+          <li>Знаешь кто ты за всеми ролями</li>
+          <li>Внутренняя опора и равновесие</li>
+          <li>Слышишь себя и следуешь желаниям</li>
+          <li>Дома в себе — везде</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="container">
+    <span class="sec-label reveal" style="text-align:center;display:block">Программы</span>
+    <h2 class="sec-title reveal" style="text-align:center">Выбери свой первый шаг</h2>
+    <p class="sec-sub reveal" style="text-align:center">Каждый продукт ведёт тебя глубже к себе</p>
+    <div class="prod-grid reveal">
+
+      <div class="prod">
+        <div class="prod-badge free">Бесплатно</div>
+        <div class="prod-emoji">🎁</div>
+        <div class="prod-name">Медитация «Возвращение домой»</div>
+        <div class="prod-desc">12 минут · голос Оксаны · мягкое возвращение к себе</div>
+        <ul class="prod-includes">
+          <li>Снятие масок и ролей</li>
+          <li>Заземление через природу</li>
+          <li>Связь с родом предков</li>
+          <li>Возвращение к себе настоящей</li>
+        </ul>
+        <div class="prod-price">0 руб. <small>бесплатно</small></div>
+        <a href="#contact" class="prod-btn active">Написать ДОМОЙ →</a>
+      </div>
+
+      <div class="prod">
+        <div class="prod-badge">Журнал</div>
+        <div class="prod-emoji">📖</div>
+        <div class="prod-name">«Женщина за маской»</div>
+        <div class="prod-desc">PDF-журнал 11 страниц · работа дома в своём темпе</div>
+        <ul class="prod-includes">
+          <li>5 глав · Journaling-вопросы</li>
+          <li>Ритуалы для каждой темы</li>
+          <li>Работа с 5 архетипами</li>
+          <li>Лунный календарь · Jahreskreis</li>
+        </ul>
+        <div class="prod-price">1.500 руб. <small>разовая покупка</small></div>
+        <a href="#contact" class="prod-btn">Написать МАСКА →</a>
+      </div>
+
+      <div class="prod">
+        <div class="prod-badge">Тест</div>
+        <div class="prod-emoji">🌀</div>
+        <div class="prod-name">«Твоя женская природа»</div>
+        <div class="prod-desc">7 вопросов · персональный PDF-результат</div>
+        <ul class="prod-includes">
+          <li>Ведущий архетип (по Юнгу)</li>
+          <li>Активная чакра (по Ведам)</li>
+          <li>Внутренний сезон (Jahreskreis)</li>
+          <li>Три конкретных шага</li>
+        </ul>
+        <div class="prod-price">900 руб. <small>+ к журналу</small></div>
+        <a href="#contact" class="prod-btn">Написать ДОМОЙ →</a>
+      </div>
+
+      <div class="prod">
+        <div class="prod-badge">Группа</div>
+        <div class="prod-emoji">🌸</div>
+        <div class="prod-name">«Матрёшка» · 6 недель</div>
+        <div class="prod-desc">Онлайн-группа · до 10 женщин · живые встречи</div>
+        <ul class="prod-includes">
+          <li>6 встреч Zoom · каждые 7 дней</li>
+          <li>МАК · Расстановки · Женский круг</li>
+          <li>Телесные практики · Ритуалы</li>
+          <li>Закрытый чат поддержки</li>
+        </ul>
+        <div class="prod-price">30.000 руб. <small>за программу</small></div>
+        <a href="#contact" class="prod-btn">Написать МАТРЁШКА →</a>
+      </div>
+
+      <div class="prod" style="border-color:var(--ro)">
+        <div class="prod-badge vip">VIP</div>
+        <div class="prod-emoji">👑</div>
+        <div class="prod-name">«Путь домой» · 3 месяца 1:1</div>
+        <div class="prod-desc">Личное сопровождение · самый глубокий путь</div>
+        <ul class="prod-includes">
+          <li>6 личных сессий (60-90 мин)</li>
+          <li>Ежедневная поддержка Пн-Пт</li>
+          <li>Диагностика Матрицы до/после</li>
+          <li>Ритуальный календарь на год</li>
+          <li>Консультация по стилю и ароматам</li>
+        </ul>
+        <div class="prod-price">100.000 руб. <small>или 3×35.000</small></div>
+        <a href="#contact" class="prod-btn active">Написать HEIMWEG →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <span class="sec-label reveal" style="text-align:center;display:block">Отзывы</span>
+    <h2 class="sec-title reveal" style="text-align:center">Что говорят женщины</h2>
+    <div class="floral reveal"><span>🌸</span></div>
+    <div class="t-grid reveal">
+      <div class="t-card">
+        <div class="t-q">"</div>
+        <p class="t-text">Оксана помогла мне прийти к внутреннему равновесию, раскрыть мои женские качества и снова почувствовать связь с собой. Она лучезарный человек который меняет жизнь других к лучшему.</p>
+        <div class="t-name">Виктория</div>
+        <div class="t-role">Мама двух детей</div>
+      </div>
+      <div class="t-card">
+        <div class="t-q">"</div>
+        <p class="t-text">Оксана — очень честная, аутентичная, любящая сопровождающая, абсолютно свободная от осуждения. Её программа помогает многим уставшим женщинам найти себя.</p>
+        <div class="t-name">Жасмин</div>
+        <div class="t-role">Натуропатолог</div>
+      </div>
+      <div class="t-card">
+        <div class="t-q">"</div>
+        <p class="t-text">Оксана всегда напоминает нам в нужный момент как важно находить время для себя. Она создаёт удивительную атмосферу тепла и принятия.</p>
+        <div class="t-name">Ютта</div>
+        <div class="t-role">Предпринимательница</div>
+      </div>
+      <div class="t-card">
+        <div class="t-q">"</div>
+        <p class="t-text">Спасибо за твои слова и работу. Я часто узнавала себя в них. Ты нашла именно те слова которые мне были нужны. Я снова смотрю на себя лучше и добрее.</p>
+        <div class="t-name">Анни</div>
+        <div class="t-role">Мама трёх детей, педагог</div>
+      </div>
+      <div class="t-card">
+        <div class="t-q">"</div>
+        <p class="t-text">Программа очень хорошо выстроена. Видно сколько сердца, ясности и структуры ты в неё вложила. Содержание невероятно ценное.</p>
+        <div class="t-name">Вайда</div>
+        <div class="t-role">Участница программы</div>
+      </div>
+      <div class="t-card">
+        <div class="t-q">"</div>
+        <p class="t-text">Большое спасибо ещё раз за твою замечательную работу и за то что ты делишься всем этим с нами. Это действительно меняет жизнь.</p>
+        <div class="t-name">Коринна</div>
+        <div class="t-role">Мама четырёх детей, декоратор</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <span class="sec-label reveal" style="text-align:center;display:block">FAQ</span>
+    <h2 class="sec-title reveal" style="text-align:center">Частые вопросы</h2>
+    <div class="floral reveal"><span>🪆</span></div>
+    <div class="faq-list reveal">
+
+      <div class="faq-item">
+        <div class="faq-q serif">Для кого эта работа?</div>
+        <div class="faq-a">Для женщин 35+ которые живут в Европе и чувствуют что устали жить не своей жизнью. Которые носят маску хорошей девочки, потеряли себя в ролях мамы и жены, находятся между двух культур или просто чувствуют что внутри есть что-то большее.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q serif">Нужен ли опыт в духовных практиках?</div>
+        <div class="faq-a">Нет. Я работаю с женщинами с любым уровнем опыта. Важно только одно — желание найти себя настоящую. Всё остальное я объясню и проведу тебя шаг за шагом.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q serif">Как проходит работа онлайн?</div>
+        <div class="faq-a">Все сессии через Zoom. Группа «Матрёшка» — живые встречи раз в неделю плюс закрытый чат. VIP «Путь домой» — личные сессии и ежедневная поддержка в мессенджере. Ты можешь быть где угодно в мире.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q serif">Сколько времени нужно в неделю?</div>
+        <div class="faq-a">Для группы «Матрёшка» — 1,5-2 часа в неделю на встречу плюс небольшие практики дома. Всё создано для занятых женщин — мам, работающих, живущих в разных часовых поясах.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q serif">С чего начать если не знаю что выбрать?</div>
+        <div class="faq-a">Начни с бесплатной медитации «Возвращение домой». Напиши мне слово ДОМОЙ в директ — я отвечу лично и помогу разобраться что подойдёт именно тебе. Без давления, просто живой разговор.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q serif">На каком языке ведётся работа?</div>
+        <div class="faq-a">Русский — для русскоязычных клиенток. Немецкий — для немецкоязычных. Я свободно говорю на обоих языках. Группы веду на русском, для немецкоязычных есть отдельное расписание.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contact">
+  <div class="container" style="text-align:center">
+    <span class="sec-label" style="color:var(--go)">Первый шаг</span>
+    <h2 class="cta-title">Напиши мне слово<br><em>«Домой»</em></h2>
+    <p class="cta-sub">Я отвечу лично — и пришлю медитацию бесплатно</p>
+    <div class="cta-word">Д О М О Й</div>
+    <p class="cta-note">или по-немецки: H E I M W E G — для VIP-программы</p>
+    <div class="cta-btns">
+      <a href="https://instagram.com/oxana.schulz" target="_blank" class="btn-cream">📱 Instagram @oxana.schulz</a>
+      <a href="https://instagram.com/oxana_schulz_fra" target="_blank" class="btn-outline-light">📱 Instagram DE</a>
+      <a href="https://wa.me/49000000000" target="_blank" class="btn-outline-light">💬 WhatsApp</a>
+      <a href="https://taplink.cc/oxana.schulz" target="_blank" class="btn-outline-light">🔗 Taplink</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-brand">
+    <div class="f-name">Оксана Шульц 🪆</div>
+    <div class="f-tag">Архитектор женской природы</div>
+    <p>Помогаю женщинам 35+ в Европе выйти из усталости и масок — к себе настоящей и женскому счастью.</p>
+  </div>
+  <div class="f-col">
+    <h4>Программы</h4>
+    <a href="#products">🎁 Медитация — бесплатно</a>
+    <a href="#products">📖 Журнал — 1.500 руб.</a>
+    <a href="#products">🌀 Тест — 900 руб.</a>
+    <a href="#products">🌸 Матрёшка — 30.000 руб.</a>
+    <a href="#products">👑 Путь домой — 100.000 руб.</a>
+  </div>
+  <div class="f-col">
+    <h4>Контакт</h4>
+    <a href="https://instagram.com/oxana.schulz" target="_blank">Instagram RU @oxana.schulz</a>
+    <a href="https://instagram.com/oxana_schulz_fra" target="_blank">Instagram DE @oxana_schulz_fra</a>
+    <a href="https://taplink.cc/oxana.schulz" target="_blank">Taplink</a>
+    <a href="https://wa.me/49000000000" target="_blank">WhatsApp</a>
+  </div>
+  <div class="f-bottom">
+    <p>© 2025 Oxana Schulz · Мир изменился. Женская природа — нет.</p>
+    <div class="f-social">
+      <a href="https://instagram.com/oxana.schulz" target="_blank">Instagram RU</a>
+      <a href="https://instagram.com/oxana_schulz_fra" target="_blank">Instagram DE</a>
+      <a href="https://taplink.cc/oxana.schulz" target="_blank">Taplink</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    e.preventDefault();
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+
+// Scroll reveal
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.querySelector('.faq-q').addEventListener('click',()=>{
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!open)item.classList.add('open');
+  });
+});
+</script>
+</body>
+</html>
